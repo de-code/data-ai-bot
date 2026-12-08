@@ -6,6 +6,6 @@ opentelemetry-sdk==1.46.1
 openinference-instrumentation-smolagents==0.1.54
 PyYAML==6.0.4
 requests==2.34.2
-slack-bolt==1.30.0
+slack-bolt==1.31.0
 slack-sdk==3.49.0
 smolagents[mcp,openai]==1.26.0
