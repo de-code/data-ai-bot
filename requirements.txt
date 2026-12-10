@@ -1,4 +1,4 @@
-cachetools==7.0.6
+cachetools==8.0.5
 google-cloud-bigquery==3.47.1
 markdown-to-mrkdwn==0.4.0
 opentelemetry-exporter-otlp==1.46.1
