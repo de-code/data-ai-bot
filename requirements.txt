@@ -3,7 +3,7 @@ google-cloud-bigquery==3.47.2
 markdown-to-mrkdwn==0.4.0
 opentelemetry-exporter-otlp==1.46.1
 opentelemetry-sdk==1.46.1
-openinference-instrumentation-smolagents==0.1.54
+openinference-instrumentation-smolagents==0.1.55
 PyYAML==6.0.4
 requests==2.34.2
 slack-bolt==1.31.0
