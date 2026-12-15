@@ -1,4 +1,4 @@
-arize-phoenix==22.3.0
+arize-phoenix==23.0.0
 flake8==7.5.0
 pylint==4.2.0
 pytest==9.2.0
